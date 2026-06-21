@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taxi Italia — Transport Privat &amp; Sigurt</title>
+<meta name="description" content="Taxi Italia — sherbim taksi privat, 24/7. Transfer aeroporti, udhetime ne qytet dhe jashte qytetit. Telefono ose shkruaj ne WhatsApp.">
+
+<!-- Fonts: Oswald for display/headlines (bold, road-sign character), Inter for body -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Signature tricolor seam — the Italian flag thread that runs through the whole site -->
+<div class="tricolor-seam" aria-hidden="true"></div>
+
+<!-- ========== HEADER / NAVBAR ========== -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner container">
+
+    <a href="#home" class="brand" aria-label="Taxi Italia — Home">
+      <span class="brand__badge">
+        <span class="brand__badge-text">TAXI</span>
+      </span>
+      <span class="brand__name">Taxi<span class="brand__accent">Italia</span></span>
+    </a>
+
+    <nav class="nav" id="primaryNav">
+      <ul class="nav__list">
+        <li><a href="#home" class="nav__link" data-i18n="nav.home">Kreu</a></li>
+        <li><a href="#services" class="nav__link" data-i18n="nav.services">Sherbimet</a></li>
+        <li><a href="#prices" class="nav__link" data-i18n="nav.prices">Cmimet</a></li>
+        <li><a href="#gallery" class="nav__link" data-i18n="nav.gallery">Galeria</a></li>
+        <li><a href="#contact" class="nav__link" data-i18n="nav.contact">Kontakt</a></li>
+      </ul>
+    </nav>
+
+    <div class="navbar__right">
+      <div class="lang-switch" role="group" aria-label="Zgjidh gjuhen / Select language">
+        <button type="button" class="lang-btn is-active" data-lang="sq">SQ</button>
+        <button type="button" class="lang-btn" data-lang="it">IT</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+
+      <a href="tel:+355689090125" class="navbar__call" aria-label="Call Taxi Italia">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>068 909 0125</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Hap menune" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="home">
+  <div class="hero__media">
+    <img src="images/car-main.jpg" alt="Taxi Italia — makina premium BYD me targe TAXI ITALIA" loading="eager">
+    <div class="hero__scrim"></div>
+  </div>
+
+  <div class="hero__content container">
+    <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="hero.eyebrow">Taxi Privat — Tirane &amp; Rrethina</span></p>
+    <h1 class="hero__title">TAXI <span>ITALIA</span></h1>
+    <p class="hero__subtitle" data-i18n="hero.subtitle">Transport taksi i sigurt, komod dhe i besueshëm — 24 orë në ditë, çdo ditë.</p>
+
+    <div class="hero__cta">
+      <a href="tel:+355689090125" class="btn btn--gold">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span data-i18n="hero.ctaCall">Telefono Tani</span>
+      </a>
+      <a href="https://wa.me/355689090125?text=Pershendetje,%20dua%20te%20rezervoj%20nje%20taxi" target="_blank" rel="noopener" class="btn btn--whatsapp" id="heroWaBtn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.78 14.16c-.24.68-1.4 1.32-1.93 1.4-.49.08-1.12.11-1.81-.11-.42-.13-.95-.31-1.64-.6-2.88-1.24-4.76-4.14-4.9-4.33-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.11 1-2.4.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.81 2 .88 2.15.07.15.12.32.02.52-.1.19-.15.31-.3.48-.15.17-.31.38-.45.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.14.47.12.64-.07.17-.19.74-.86.94-1.16.2-.29.4-.24.66-.15.27.1 1.7.8 1.99.95.29.14.49.21.56.33.07.12.07.71-.17 1.39z"/></svg>
+        <span data-i18n="hero.ctaWa">WhatsApp</span>
+      </a>
+    </div>
+
+    <ul class="badges">
+      <li class="badge">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <span data-i18n="hero.badge1">Sherbim 24/7</span>
+      </li>
+      <li class="badge">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2.5 1.5V22l3.5-1 3.5 1v-1.5L12 19v-5.5z"/></svg>
+        <span data-i18n="hero.badge2">Transfer Aeroporti</span>
+      </li>
+      <li class="badge">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M5 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm14 0a2 2 0 1 0 4 0 2 2 0 0 0-4 0zM5 17V9.5a1 1 0 0 1 .3-.7l1.9-1.9A2 2 0 0 1 8.6 6.3h6.8a2 2 0 0 1 1.4.6l1.9 1.9a1 1 0 0 1 .3.7V17M3 13h18"/></svg>
+        <span data-i18n="hero.badge3">Makine Komode</span>
+      </li>
+      <li class="badge">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.4 8.4-8 11-4.6-2.6-8-6-8-11V5l8-3z"/></svg>
+        <span data-i18n="hero.badge4">Udhetim i Sigurt</span>
+      </li>
+    </ul>
+  </div>
+
+  <a href="#about" class="hero__scroll" aria-label="Scroll down">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+  </a>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="about" id="about">
+  <div class="container about__grid">
+    <div class="about__media">
+      <img src="images/car-outside-1.jpg" alt="Taxi Italia — makina BYD ngjyre e bardhe me sinjalin TAXI ITALIA" loading="lazy">
+      <div class="about__media-seam" aria-hidden="true"></div>
+    </div>
+    <div class="about__text">
+      <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span><span data-i18n="about.eyebrow">Rreth Nesh</span></p>
+      <h2 class="section-title" data-i18n="about.title">Pse Taxi Italia</h2>
+      <p class="about__lede" data-i18n="about.text">Taxi Italia ofron transport te sigurt, komod dhe te pikteshem per udhetime brenda qytetit, transferta aeroporti, dhe udhetime jashte qytetit.</p>
+      <p class="about__sub" data-i18n="about.text2">Rezervo direkt me telefon ose WhatsApp dhe nisemi menjehere — pa pritje, pa nderlikime.</p>
+
+      <div class="about__stats">
+        <div class="about__stat">
+          <span class="about__stat-num">24/7</span>
+          <span class="about__stat-label" data-i18n="about.stat1">Ne dispozicion</span>
+        </div>
+        <div class="about__stat">
+          <span class="about__stat-num">100%</span>
+          <span class="about__stat-label" data-i18n="about.stat2">Udhetim i sigurt</span>
+        </div>
+        <div class="about__stat">
+          <span class="about__stat-num">5★</span>
+          <span class="about__stat-label" data-i18n="about.stat3">Sherbim premium</span>
+        </div>
+      </div>
+
+      <a href="tel:+355689090125" class="link-cta">
+        <span data-i18n="about.cta">Telefono per rezervim</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span><span data-i18n="services.eyebrow">Sherbimet</span></p>
+      <h2 class="section-title" data-i18n="services.title">Sherbimet Tona</h2>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <span class="card__icon">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l8-4 8 4v14M9 21V12h6v9M9 9h.01M15 9h.01M9 13h.01M15 13h.01"/></svg>
+        </span>
+        <h3 class="card__title" data-i18n="services.s1.title">Taxi ne Qytet</h3>
+        <p class="card__desc" data-i18n="services.s1.desc">Udhetime te shpejta e komode brenda qytetit, ne çdo ore te dites.</p>
+      </article>
+
+      <article class="card">
+        <span class="card__icon">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2.5 1.5V22l3.5-1 3.5 1v-1.5L12 19v-5.5z"/></svg>
+        </span>
+        <h3 class="card__title" data-i18n="services.s2.title">Transfer Aeroporti</h3>
+        <p class="card__desc" data-i18n="services.s2.desc">Te marrim ne kohe per fluturimin tuaj — pa stres, pa vonesa.</p>
+      </article>
+
+      <article class="card">
+        <span class="card__icon">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 20l-5.447-2.724A1 1 0 0 1 3 16.382V5.618a1 1 0 0 1 1.447-.894L9 7m0 13l6-3m-6 3V7m6 10l5.447 2.724A1 1 0 0 0 21 18.83V8.05a1 1 0 0 0-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+        </span>
+        <h3 class="card__title" data-i18n="services.s3.title">Udhetime Jashte Qytetit</h3>
+        <p class="card__desc" data-i18n="services.s3.desc">Per pushime, takime apo vizita — udhetojme kudo ju deshironi.</p>
+      </article>
+
+      <article class="card">
+        <span class="card__icon">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="14" r="4"/><path d="M10.5 11.5L19 3m0 0h-4m4 0v4M14 8l2 2"/></svg>
+        </span>
+        <h3 class="card__title" data-i18n="services.s4.title">Rezervime Private</h3>
+        <p class="card__desc" data-i18n="services.s4.desc">Sherbim ekskluziv per evente, biznese dhe udhetime te planifikuara.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PRICE LIST ========== -->
+<section class="prices" id="prices">
+  <div class="container">
+    <div class="section-head section-head--light">
+      <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="prices.eyebrow">Cmimet</span></p>
+      <h2 class="section-title section-title--light" data-i18n="prices.title">Lista e Çmimeve</h2>
+      <p class="prices__note" data-i18n="prices.note">Çmimet jane ne EUR. Per konfirmim apo destinacione te tjera, na kontaktoni direkt.</p>
+    </div>
+
+    <button type="button" class="price-frame" id="priceImgTrigger" aria-label="Zmadho listen e çmimeve">
+      <img src="images/price-list.jpg" alt="Taxi Italia — Lista e Çmimeve / Price List" loading="lazy">
+      <span class="price-frame__zoom">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg>
+        <span data-i18n="prices.zoom">Kliko per ta zmadhuar</span>
+      </span>
+    </button>
+  </div>
+</section>
+
+<!-- ========== GALLERY ========== -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span><span data-i18n="gallery.eyebrow">Galeria</span></p>
+      <h2 class="section-title" data-i18n="gallery.title">Makina Jone</h2>
+    </div>
+
+    <div class="gallery__grid">
+      <button type="button" class="gallery__item gallery__item--wide" data-img="images/car-outside-1.jpg">
+        <img src="images/car-outside-1.jpg" alt="Taxi Italia — pamje e jashtme nga para" loading="lazy">
+        <span class="gallery__zoom">+</span>
+      </button>
+      <button type="button" class="gallery__item" data-img="images/car-inside-1.jpg">
+        <img src="images/car-inside-1.jpg" alt="Taxi Italia — interier, tabela e komandave" loading="lazy">
+        <span class="gallery__zoom">+</span>
+      </button>
+      <button type="button" class="gallery__item" data-img="images/car-outside-2.jpg">
+        <img src="images/car-outside-2.jpg" alt="Taxi Italia — pamje e jashtme nga mbrapa" loading="lazy">
+        <span class="gallery__zoom">+</span>
+      </button>
+      <button type="button" class="gallery__item" data-img="images/car-inside-2.jpg">
+        <img src="images/car-inside-2.jpg" alt="Taxi Italia — interier, ndenjeset e pasme" loading="lazy">
+        <span class="gallery__zoom">+</span>
+      </button>
+      <button type="button" class="gallery__item" data-img="images/car-outside-3.jpg">
+        <img src="images/car-outside-3.jpg" alt="Taxi Italia — targa dhe pamja e mbrapme" loading="lazy">
+        <span class="gallery__zoom">+</span>
+      </button>
+      <button type="button" class="gallery__item" data-img="images/car-inside-3.jpg">
+        <img src="images/car-inside-3.jpg" alt="Taxi Italia — interier, hapesira e pasme" loading="lazy">
+        <span class="gallery__zoom">+</span>
+      </button>
+      <button type="button" class="gallery__item gallery__item--wide" data-img="images/car-outside-4.jpg">
+        <img src="images/car-outside-4.jpg" alt="Taxi Italia — makina ne perendim dielli" loading="lazy">
+        <span class="gallery__zoom">+</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head section-head--light">
+      <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="contact.eyebrow">Kontakt</span></p>
+      <h2 class="section-title section-title--light" data-i18n="contact.title">Na Kontaktoni</h2>
+      <p class="contact__subtitle" data-i18n="contact.subtitle">Rezervo tani me një telefonatë apo mesazh</p>
+    </div>
+
+    <div class="contact__top">
+      <div class="contact__phone">
+        <span class="contact__phone-label" data-i18n="contact.phoneLabel">Na telefononi</span>
+        <a href="tel:+355689090125" class="contact__phone-num">068 909 0125</a>
+      </div>
+      <div class="contact__buttons">
+        <a href="tel:+355689090125" class="btn btn--gold btn--lg">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span data-i18n="contact.callBtn">Telefono Taxi Italia</span>
+        </a>
+        <a href="https://wa.me/355689090125" target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.78 14.16c-.24.68-1.4 1.32-1.93 1.4-.49.08-1.12.11-1.81-.11-.42-.13-.95-.31-1.64-.6-2.88-1.24-4.76-4.14-4.9-4.33-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.11 1-2.4.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.81 2 .88 2.15.07.15.12.32.02.52-.1.19-.15.31-.3.48-.15.17-.31.38-.45.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.14.47.12.64-.07.17-.19.74-.86.94-1.16.2-.29.4-.24.66-.15.27.1 1.7.8 1.99.95.29.14.49.21.56.33.07.12.07.71-.17 1.39z"/></svg>
+          <span data-i18n="contact.waBtn">Mesazh ne WhatsApp</span>
+        </a>
+      </div>
+    </div>
+
+    <form class="form" id="reservationForm">
+      <div class="form__row">
+        <div class="form__field">
+          <label for="f-name" data-i18n="form.name">Emri</label>
+          <input type="text" id="f-name" name="name" required>
+        </div>
+        <div class="form__field">
+          <label for="f-pickup" data-i18n="form.pickup">Vendndodhja e Marrjes</label>
+          <input type="text" id="f-pickup" name="pickup" required>
+        </div>
+      </div>
+      <div class="form__row">
+        <div class="form__field">
+          <label for="f-dest" data-i18n="form.dest">Destinacioni</label>
+          <input type="text" id="f-dest" name="destination" required>
+        </div>
+        <div class="form__field">
+          <label for="f-msg" data-i18n="form.message">Mesazhi (opsionale)</label>
+          <input type="text" id="f-msg" name="message">
+        </div>
+      </div>
+      <button type="submit" class="btn btn--whatsapp btn--block">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.78 14.16c-.24.68-1.4 1.32-1.93 1.4-.49.08-1.12.11-1.81-.11-.42-.13-.95-.31-1.64-.6-2.88-1.24-4.76-4.14-4.9-4.33-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.11 1-2.4.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.81 2 .88 2.15.07.15.12.32.02.52-.1.19-.15.31-.3.48-.15.17-.31.38-.45.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.14.47.12.64-.07.17-.19.74-.86.94-1.16.2-.29.4-.24.66-.15.27.1 1.7.8 1.99.95.29.14.49.21.56.33.07.12.07.71-.17 1.39z"/></svg>
+        <span data-i18n="form.submit">Dergo ne WhatsApp</span>
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <span class="brand__badge">
+        <span class="brand__badge-text">TAXI</span>
+      </span>
+      <span class="brand__name brand__name--footer">Taxi<span class="brand__accent">Italia</span></span>
+    </div>
+
+    <div class="footer__col">
+      <a href="tel:+355689090125" class="footer__link">068 909 0125</a>
+      <a href="https://instagram.com/taxi_italia_" target="_blank" rel="noopener" class="footer__link">@taxi_italia_</a>
+    </div>
+
+    <div class="footer__col footer__col--right">
+      <p class="footer__tagline" data-i18n="footer.tagline">Udhetoni te qete, ne kujdesemi per ju.</p>
+      <p class="footer__copy" data-i18n="footer.copy">© 2026 Taxi Italia. Te gjitha te drejtat e rezervuara.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== LIGHTBOX MODAL (shared: gallery + price list) ========== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+  <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Mbyll">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<a href="https://wa.me/355689090125" target="_blank" rel="noopener" class="float-wa" id="floatWaBtn" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.78 14.16c-.24.68-1.4 1.32-1.93 1.4-.49.08-1.12.11-1.81-.11-.42-.13-.95-.31-1.64-.6-2.88-1.24-4.76-4.14-4.9-4.33-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.11 1-2.4.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.81 2 .88 2.15.07.15.12.32.02.52-.1.19-.15.31-.3.48-.15.17-.31.38-.45.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.14.47.12.64-.07.17-.19.74-.86.94-1.16.2-.29.4-.24.66-.15.27.1 1.7.8 1.99.95.29.14.49.21.56.33.07.12.07.71-.17 1.39z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
